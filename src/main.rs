@@ -13,7 +13,7 @@ fn main() -> ! {
     rprintln!("Hello, world!");
 
     let peripherals = pac::Peripherals::take().unwrap();
-    let mut reset_clock_control = peripherals.RCC.constrain();
+    let mut rcc = peripherals.RCC.constrain();
 
     loop {
         rprintln!("Running. . .");
